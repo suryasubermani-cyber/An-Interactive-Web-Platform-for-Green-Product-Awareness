@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Contact & Feedback | An Interactive Web Platform for Green Product Awareness
+    </title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header class="header">
+      <div class="container nav">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🌿</span>
+          <span>Green Product Awareness</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Green Products</a>
+          <a href="awareness.html">Awareness Tips</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h1 class="section-title">Share Your Feedback</h1>
+          <p class="section-subtitle">
+            Use this form to send your suggestions, questions, or ideas for
+            additional green products and sustainability topics that can be added to
+            this educational portal.
+          </p>
+
+          <div class="contact-layout">
+            <div class="contact-card">
+              <form id="contact-form" novalidate>
+                <div class="contact-row">
+                  <div class="form-group">
+                    <label class="form-label" for="name">Name</label>
+                    <input
+                      type="text"
+                      id="name"
+                      class="form-input"
+                      placeholder="Enter your full name"
+                      autocomplete="off"
+                    />
+                    <div id="name-error" class="form-error"></div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="email">Email</label>
+                    <input
+                      type="email"
+                      id="email"
+                      class="form-input"
+                      placeholder="you@example.com"
+                      autocomplete="off"
+                    />
+                    <div id="email-error" class="form-error"></div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="message">Message</label>
+                  <textarea
+                    id="message"
+                    class="form-textarea"
+                    placeholder="Share your feedback, ideas, or questions here..."
+                  ></textarea>
+                  <div id="message-error" class="form-error"></div>
+                  <p class="form-helper">
+                    All fields are required. Your response will be used only for
+                    academic and demonstration purposes.
+                  </p>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Submit Feedback</button>
+              </form>
+            </div>
+
+            <aside class="contact-aside">
+              <h3>Why your feedback matters</h3>
+              <p>
+                This static web project is designed to educate visitors about green
+                products and sustainable practices. Your suggestions help improve the
+                clarity of information and identify new topics.
+              </p>
+              <p>
+                Since this portal uses only HTML, CSS, and JavaScript, messages are not
+                stored in any database. The alert shown after submission confirms that
+                the form has been validated successfully.
+              </p>
+              <div class="contact-badges">
+                <span class="contact-badge">Pure front‑end</span>
+                <span class="contact-badge">No server storage</span>
+                <span class="contact-badge">College‑friendly project</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-about">
+          <strong>Contact & Feedback</strong>
+          <p class="tagline">
+            Use this space to refine and extend the portal as your understanding of
+            sustainability grows.
+          </p>
+        </div>
+        <div>
+          <div class="muted">
+            © <span id="year"></span> An Interactive Web Platform for Green Product
+            Awareness
+          </div>
+        </div>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Visit project on Facebook">f</a>
+          <a href="#" class="social-icon" aria-label="Visit project on Twitter">t</a>
+          <a href="#" class="social-icon" aria-label="Visit project on Instagram">◎</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var yearSpan = document.getElementById("year");
+        if (yearSpan) {
+          yearSpan.textContent = new Date().getFullYear();
+        }
+      });
+    </script>
+    <script src="script.js"></script>
+  </body>
+  </html>
+

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Awareness Tips | An Interactive Web Platform for Green Product Awareness
+    </title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header class="header">
+      <div class="container nav">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🌿</span>
+          <span>Green Product Awareness</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Green Products</a>
+          <a href="awareness.html" class="active">Awareness Tips</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h1 class="section-title">Sustainability & Awareness Tips</h1>
+          <p class="section-subtitle">
+            Adopting a greener lifestyle does not require big sacrifices. Start with
+            small changes in the way you use resources such as plastic, electricity,
+            and water.
+          </p>
+
+          <div class="tips-grid">
+            <article class="tip">
+              <div class="tip-icon">🚫🥤</div>
+              <div>
+                <h2 class="tip-title">Reduce Plastic Usage</h2>
+                <p class="tip-text">
+                  Avoid single‑use plastics like straws, cups, and cutlery. Carry your
+                  own reusable alternatives made from metal, bamboo, or glass.
+                </p>
+                <p class="tip-tag">Impact: Less plastic waste and cleaner oceans.</p>
+              </div>
+            </article>
+
+            <article class="tip">
+              <div class="tip-icon">💡</div>
+              <div>
+                <h2 class="tip-title">Save Electricity</h2>
+                <p class="tip-text">
+                  Switch off lights, fans, and chargers when not in use. Use natural
+                  light during the day and energy‑efficient LED bulbs at night.
+                </p>
+                <p class="tip-tag">Impact: Reduced carbon emissions from power plants.</p>
+              </div>
+            </article>
+
+            <article class="tip">
+              <div class="tip-icon">🔁</div>
+              <div>
+                <h2 class="tip-title">Use Reusable Products</h2>
+                <p class="tip-text">
+                  Carry reusable bottles, food containers, and coffee cups. This small
+                  habit drastically cuts down packaging waste during travel or work.
+                </p>
+                <p class="tip-tag">
+                  Impact: Minimizes landfill waste and encourages responsible habits.
+                </p>
+              </div>
+            </article>
+
+            <article class="tip">
+              <div class="tip-icon">♻️</div>
+              <div>
+                <h2 class="tip-title">Follow Recycling Methods</h2>
+                <p class="tip-text">
+                  Separate dry and wet waste at home, reuse containers creatively, and
+                  send recyclables to proper collection centers.
+                </p>
+                <p class="tip-tag">
+                  Impact: Conserves raw materials and cuts down resource extraction.
+                </p>
+              </div>
+            </article>
+
+            <article class="tip">
+              <div class="tip-icon">💧</div>
+              <div>
+                <h2 class="tip-title">Practice Water Conservation</h2>
+                <p class="tip-text">
+                  Turn off taps while brushing, take shorter showers, repair leaks, and
+                  use a bucket for washing vehicles instead of a hose.
+                </p>
+                <p class="tip-tag">
+                  Impact: Saves precious freshwater and lowers water treatment demands.
+                </p>
+              </div>
+            </article>
+
+            <article class="tip">
+              <div class="tip-icon">🚶‍♀️</div>
+              <div>
+                <h2 class="tip-title">Adopt Eco‑Friendly Transport</h2>
+                <p class="tip-text">
+                  Whenever possible, walk, cycle, or use public transport instead of
+                  private vehicles to reduce fuel consumption.
+                </p>
+                <p class="tip-tag">
+                  Impact: Reduces air pollution and greenhouse gas emissions.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="pill-row">
+            <span class="pill">Think before you throw</span>
+            <span class="pill">Choose reusable first</span>
+            <span class="pill">Energy‑smart homes</span>
+            <span class="pill">Water‑wise habits</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-about">
+          <strong>Awareness matters</strong>
+          <p class="tagline">
+            The decisions you make each day can protect or pollute the environment.
+            Start small and stay consistent.
+          </p>
+        </div>
+        <div>
+          <div class="muted">
+            © <span id="year"></span> An Interactive Web Platform for Green Product
+            Awareness
+          </div>
+        </div>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Visit project on Facebook">f</a>
+          <a href="#" class="social-icon" aria-label="Visit project on Twitter">t</a>
+          <a href="#" class="social-icon" aria-label="Visit project on Instagram">◎</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var yearSpan = document.getElementById("year");
+        if (yearSpan) {
+          yearSpan.textContent = new Date().getFullYear();
+        }
+      });
+    </script>
+    <script src="script.js"></script>
+  </body>
+  </html>
+
